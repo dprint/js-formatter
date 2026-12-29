@@ -17,6 +17,7 @@
     "npm:@dprint/json@~0.21.1": "0.21.3",
     "npm:@dprint/markdown@0.20": "0.20.0",
     "npm:@dprint/typescript@~0.95.13": "0.95.15",
+    "npm:gagen@0.10": "0.10.0",
     "npm:wabt@1.0.39": "1.0.39"
   },
   "jsr": {
@@ -91,6 +92,10 @@
     "@dprint/typescript@0.95.15": {
       "integrity": "sha512-PQGYicsjlv7Eq+5BzpI04Ow2N9xeHkjr9O1TG3lDebK2B48IvXFQz0RwO4OhkKj22o7YLcjVIFM6WL7zVuM2ng=="
     },
+    "gagen@0.10.0": {
+      "integrity": "sha512-0nbZPiM+XTAAJMUZNR5xaT7RDjG9ceoiCvKu1K8kOh2/wHthKAjp7YhMH7AV/taTp7dzDoN1cPTIwOmax7wV4g==",
+      "bin": true
+    },
     "wabt@1.0.39": {
       "integrity": "sha512-ba+dRL/75VQQY7RkU/CgriGbkoWAfS8TDyUlJfJhJ8KhtXgMl5dhNvoPNUcQ9IWRhW8u41glMSuZeTvsYq2rRg==",
       "bin": true
@@ -104,6 +109,7 @@
       "npm:@dprint/json@~0.21.1",
       "npm:@dprint/markdown@0.20",
       "npm:@dprint/typescript@~0.95.13",
+      "npm:gagen@0.10",
       "npm:wabt@1.0.39"
     ]
   }

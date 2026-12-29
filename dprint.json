@@ -1,7 +1,8 @@
 {
   "excludes": [
     "**/node_modules",
-    "**/*-lock.json"
+    "**/*-lock.json",
+    ".github/workflows/*.generated.yml"
   ],
   "plugins": [
     "https://plugins.dprint.dev/typescript-0.95.13.wasm",
