@@ -1,7 +1,8 @@
 {
   "name": "@dprint/formatter",
   "tasks": {
-    "build:npm": "deno run -A ./scripts/build_npm.ts"
+    "build:npm": "deno run -A ./scripts/build_npm.ts",
+    "generate": "deno run -A gagen"
   },
   "test": {
     "permissions": {
@@ -15,6 +16,7 @@
     "@dprint/markdown": "npm:@dprint/markdown@^0.20.0",
     "@dprint/typescript": "npm:@dprint/typescript@^0.95.13",
     "@std/assert": "jsr:@std/assert@1",
+    "gagen": "npm:gagen@^0.10.0",
     "wabt": "npm:wabt@1.0.39"
   },
   "publish": {
@@ -26,6 +28,7 @@
   },
   "exports": "./mod.ts",
   "exclude": [
+    ".github/workflows/*.generated.yml",
     "npm"
   ]
 }
